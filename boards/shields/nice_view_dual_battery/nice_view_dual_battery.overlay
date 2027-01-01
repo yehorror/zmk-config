@@ -1,0 +1,1 @@
+/* Zephyr finds shields by their overlay file. The hardware is set up by the nice_view shield. */
